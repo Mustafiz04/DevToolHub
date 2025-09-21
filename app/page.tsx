@@ -35,7 +35,7 @@ export default function HomePage() {
       href: "/base64-tool",
       icon: "🔤",
       features: ["File support", "Batch processing", "Copy to clipboard"],
-      available: false,
+      available: true,
     },
   ];
 

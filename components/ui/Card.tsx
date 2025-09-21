@@ -121,5 +121,3 @@ export {
   CardDescription,
   CardContent,
 };
-
-// File location: components/ui/Card.tsx

@@ -74,3 +74,56 @@ export interface KeyboardShortcut {
   description: string;
   category: string;
 }
+
+
+// base64 encoder
+export interface Base64Result {
+  success: boolean;
+  data: string;
+  error?: string;
+}
+
+export interface FileData {
+  name: string;
+  type: string;
+  size: number;
+  content: string;
+  preview?: string;
+}
+
+export interface BatchItem {
+  id: string;
+  type: 'text' | 'file';
+  input: string | File;
+  output?: string;
+  status: 'pending' | 'processing' | 'completed' | 'error';
+  error?: string;
+}
+
+export interface BatchProgress {
+  total: number;
+  completed: number;
+  errors: number;
+}
+
+export interface ClipboardResult {
+  success: boolean;
+  message: string;
+}
+
+export interface FileProcessingOptions {
+  maxSize: number;
+  allowedTypes: string[];
+}
+
+export interface JsonFormatOptions {
+  indent: number;
+  sortKeys: boolean;
+  compress: boolean;
+}
+
+export interface JsonValidationResult {
+  valid: boolean;
+  error?: string;
+  formatted?: string;
+}

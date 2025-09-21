@@ -1,5 +1,3 @@
-// components/FeaturesSection.tsx - MOBILE RESPONSIVE
-
 "use client";
 
 import { useState } from "react";

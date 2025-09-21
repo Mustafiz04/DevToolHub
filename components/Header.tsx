@@ -107,9 +107,13 @@ export function Header() {
                     >
                       JSON Formatter
                     </Link>
-                    <span className="block px-4 py-2 text-sm text-gray-400 dark:text-gray-500 cursor-not-allowed">
+                    <Link
+                      href="/base64-tool"
+                      className="block px-4 py-2 text-sm text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
+                      onClick={() => setIsDesktopDropdownOpen(false)}
+                    >
                       Base64 Tool
-                    </span>
+                    </Link>
                   </div>
                 )}
               </div>
@@ -179,9 +183,13 @@ export function Header() {
               >
                 JSON Formatter
               </Link>
-              <span className="block px-4 py-2 text-gray-400 dark:text-gray-500 cursor-not-allowed">
+              <Link
+                href="/base64-tool"
+                className="block px-4 py-2 text-sm text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
+                onClick={() => setIsDesktopDropdownOpen(false)}
+              >
                 Base64 Tool
-              </span>
+              </Link>
             </div>
           </div>
         )}
