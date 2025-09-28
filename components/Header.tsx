@@ -114,6 +114,13 @@ export function Header() {
                     >
                       Base64 Tool
                     </Link>
+                    <Link
+                      href="/qr-generator"
+                      className="block px-4 py-2 text-sm text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
+                      onClick={() => setIsDesktopDropdownOpen(false)}
+                    >
+                      QR Generator
+                    </Link>
                   </div>
                 )}
               </div>
@@ -189,6 +196,13 @@ export function Header() {
                 onClick={() => setIsDesktopDropdownOpen(false)}
               >
                 Base64 Tool
+              </Link>
+              <Link
+                href="/qr-generator"
+                className="block px-4 py-2 text-sm text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
+                onClick={() => setIsDesktopDropdownOpen(false)}
+              >
+                QR Generator
               </Link>
             </div>
           </div>

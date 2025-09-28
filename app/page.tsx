@@ -37,6 +37,19 @@ export default function HomePage() {
       features: ["File support", "Batch processing", "Copy to clipboard"],
       available: true,
     },
+    {
+      name: "QR Code Generator",
+      description:
+        "Create QR codes from text or URLs with download and customization options",
+      href: "/qr-generator",
+      icon: "🔳",
+      features: [
+        "Generate QR codes",
+        "Download PNG/SVG",
+        "Error correction levels",
+      ],
+      available: true,
+    },
   ];
 
   return (
